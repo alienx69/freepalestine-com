@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Palestine - Eid Project</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-red-50 text-gray-800 font-sans">
+  <div class="max-w-md mx-auto p-6 min-h-screen">
+
+    <h1 class="text-4xl font-bold text-red-600 text-center mt-10">Free Palestine</h1>
+    
+    <h2 class="text-2xl font-bold text-center mt-10"># Where is our eidi❓</h2>
+    
+    <p class="text-center mt-6 text-lg leading-relaxed">
+      You say you’d sacrifice for people—then start with your Eidi.
+    </p>
+
+    <!-- Donation Box -->
+    <div class="bg-white rounded-2xl p-8 mt-12 shadow">
+      <h3 class="font-bold text-xl text-center">Send Your Eidi</h3>
+      
+      <div class="mt-6 bg-gray-100 rounded-xl p-6 text-center">
+        <p class="text-4xl font-mono font-bold text-green-700">01936-854664</p>
+        <button onclick="copyNumber()" 
+                class="mt-6 w-full bg-green-600 text-white py-4 rounded-xl font-medium">
+          Copy Number
+        </button>
+      </div>
+      
+      <p class="text-center text-sm text-gray-500 mt-4">
+        Only for people who personally know me (Samiul)
+      </p>
+    </div>
+
+    <!-- Impact -->
+    <div class="mt-12">
+      <h3 class="font-bold text-xl mb-5">What Your Eidi Can Become</h3>
+      <div class="space-y-4 text-lg">
+        <div class="flex items-center gap-4 bg-white p-4 rounded-2xl">
+          🍞 <span>Food for families</span>
+        </div>
+        <div class="flex items-center gap-4 bg-white p-4 rounded-2xl">
+          🏥 <span>Medical support</span>
+        </div>
+        <div class="flex items-center gap-4 bg-white p-4 rounded-2xl">
+          🏠 <span>Shelter aid</span>
+        </div>
+        <div class="flex items-center gap-4 bg-white p-4 rounded-2xl">
+          💧 <span>Clean water</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Message -->
+    <div class="mt-12 bg-white p-6 rounded-2xl text-sm leading-relaxed">
+      <p>
+        This page is only for people who know me personally (Samiul). The goal is simple: instead of spending all Eid money, we try to turn a small part of it into help for our brothers, sisters and kids.
+      </p>
+      <p class="mt-4">
+        I will always try to be transparent with everything I do.
+      </p>
+    </div>
+
+    <!-- Raised -->
+    <div class="mt-12 text-center">
+      <p class="text-5xl font-bold text-red-600">৳50</p>
+      <p class="text-gray-500 mt-1">Raised so far</p>
+    </div>
+
+    <div class="text-center text-xs text-gray-500 mt-16">
+      Made with ❤️ by Samiul
+    </div>
+  </div>
+
+  <script>
+    function copyNumber() {
+      navigator.clipboard.writeText("01936854664");
+      alert("✅ Number Copied!\n01936854664");
+    }
+  </script>
+</body>
+</html>
